@@ -18,6 +18,7 @@
 
 ## 📊 GitHub Stats
 
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Anwar-Ansari5&theme=tokyo-night&hide_border=true)
 ![Anwar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Anwar-Ansari5&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Anwar-Ansari5&layout=compact&theme=tokyonight&hide_border=true)
 
@@ -32,7 +33,13 @@
 
 ---
 
+![Profile views](https://komarev.com/ghpvc/?username=Anwar-Ansari5&style=for-the-badge&color=blueviolet)
+
+
 ## 📫 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/anwar-ansari-b411b72b3)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anwar-ansari-b411b72b3)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anwar-Ansari5)
+
+
+![Dev quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
