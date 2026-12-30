@@ -9,6 +9,26 @@
 💡 Believer in learning by building — one project at a time.  
 ⚡ Fun fact: I'd rather train a model than watch Netflix.
 
+## 🤖 Model Card: Anwar-v1.0
+
+```text
+$ python train.py --model anwar --goal data_scientist
+
+Epoch 1/5  Python basics       ██████████  done ✅
+Epoch 2/5  Web apps (Flask)    ██████████  done ✅
+Epoch 3/5  Data Science        ██████░░░░  training...
+Epoch 4/5  Machine Learning    ████░░░░░░  training...
+Epoch 5/5  Internship          ░░░░░░░░░░  queued ⏳
+
+> Warning: model may overfit on new project ideas.
+```
+
+| Model detail | Value |
+|---|---|
+| Training data | Real-world projects |
+| Optimizer | Curiosity |
+| Known bug | Would rather train a model than watch Netflix |
+| Status | Open to internship offers 💼 |
 
 ## 🛠️ Tech Stack
 
