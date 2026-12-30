@@ -30,7 +30,7 @@
 
 ---
 
-## 🎯 Goals for 2025
+## 🎯 Goals for 2027
 
 - 📈 Master Machine Learning & Deep Learning
 - 📊 Build data science projects with real datasets
