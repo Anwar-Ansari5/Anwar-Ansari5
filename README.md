@@ -6,31 +6,6 @@
 💡 Believer in learning by building — one project at a time.  
 ⚡ Fun fact: I'd rather train a model than watch Netflix.
 
----
-
-## 🚀 Projects
-
-### 🏋️ Gym Tracker
-A full-stack web app to browse exercises, view proper form guides, and log workouts.  
-**Tech:** Python, Flask, SQLite, HTML, CSS  
-🔗 [Live Demo](https://gym-tracker-xxxx.onrender.com) • [GitHub](https://github.com/Anwar-Ansari5/Gym-Tracker)
-
-### 🎵 Moodify
-A mood-based music app with real-time song suggestions and 30-second audio previews. Integrated iTunes Search API and Spotify API via Spotipy.  
-**Tech:** Python, HTML, iTunes API, Spotify API  
-🔗 [GitHub](https://github.com/Anwar-Ansari5/moodify)
-
-### 📧 Email Automation
-A Python-based email automation system for sending personalized bulk emails with HTML templates, attachments, scheduling, and delivery analytics.  
-**Tech:** Python  
-🔗 [GitHub](https://github.com/Anwar-Ansari5/email-automation)
-
-### 👁️ YOLO Detector
-Real-time object detection web app using YOLOv8 and Flask.  
-**Tech:** Python, Flask, YOLOv8, OpenCV  
-🔗 [GitHub](https://github.com/Anwar-Ansari5/yolo-detector)
-
----
 
 ## 🛠️ Tech Stack
 
