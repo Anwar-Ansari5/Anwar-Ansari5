@@ -39,8 +39,6 @@ Epoch 5/5  Internship          ░░░░░░░░░░  queued ⏳
 ## 📊 GitHub Stats
 
 ![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Anwar-Ansari5&theme=tokyo-night&hide_border=true)
-![Anwar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Anwar-Ansari5&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Anwar-Ansari5&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
